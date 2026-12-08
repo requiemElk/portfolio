@@ -77,8 +77,10 @@ p {
 
 /*class peut être utilisé plusieurs fois sur le site*/
 .para {
-    display: flex;
-    justify-content: space-around;
+    background-color: #F3AA00;
+    border-radius: 10px;
+    display : flex;
+    justify-content : start;
     
 }
 
